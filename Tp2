@@ -1,0 +1,100 @@
+/***********************************Exercice 1**********************************************/
+//1.
+function addition(a,b){
+    return a+b;
+}
+//2.
+function estPair(n){
+    if(n % 2 == 0){
+        return true;
+    }else{
+        return false;
+    }
+}
+//3.
+console.log(addition(3,4));
+console.log(estPair(8));
+
+/*************************************Exercice 2**********************************************/
+const add = function(a,b){
+    return a+b;
+}
+console.log(add(9,4));
+const pair = function(n){
+    return n % 2 === 0
+}
+console.log(pair(9));
+//1.
+const multiple=function(a,b){
+    return a*b;
+}
+console.log(multiple(2,8));
+//2.
+const max = function(a,b){
+    if(a>=b){
+        return a;
+    }else if(b>=a){
+        return b;
+    }
+}   
+console.log("Max:",max(10,2));
+
+/***********************************Exercice 3**********************************************/
+//1.
+const sum=(a,b) =>{
+    return a+b; 
+}
+const isPair=(x)=>{
+    return x % 2 === 0;
+}
+const mult=(a,b)=>{
+    return a*b;
+}
+const maximum = (a,b)=>{
+    if(a>=b){
+        return a;
+    }else if(b>=a){
+        return b;
+    }
+}
+const carre=(a)=>{
+    return a*a;
+}
+const estMajeur=(age)=>{
+    if(age>=18){
+        return true
+    }else{
+        return false;
+    }
+}
+const calculePrixTTC=(prixHT)=>{
+    let TVA=0.2;
+    return prixHT*TVA;
+
+}
+console.log("Somme Flechee:",sum(9,10));
+console.log("Pair flechee:",isPair(3));
+console.log("Multiple flechee:",mult(10,3));
+console.log("Maximum flechee",maximum(12,8));
+console.log("Carre Flechee",carre(4));
+console.log("estMajeur:",estMajeur(19));
+console.log("prixTTC:",calculePrixTTC(1000));
+/***********************************Exercice 4**********************************************/
+const notes = [12, 8, 15, 6, 18, 10, 14]; 
+//1.
+const calculerMoyenne=function(notes){
+    let sum=0;
+    for(let i=0;i<notes.length;i++){
+        sum=sum+notes[i];
+    }
+    return Math.round(sum/notes.length);
+}
+const estAdmis=(n)=>{ note >=10; }
+const notesAdmis=notes.filter(note>=estAdmis(note));
+const notesModifier=notes.map(note>=Math.min(note + 2,20));
+
+
+console.log("Moyenne des Notes:",calculerMoyenne(notes));
+console.log("Admis:",estAdmis);
+console.log("Notes Modifier:",notesModifier);
+
